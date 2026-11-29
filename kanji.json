@@ -1,5 +1,5 @@
 {
-  "total_words": 3600,
+  "total_words": 3620,
   "levels": {
     "1": {
       "radicals": [
@@ -2099,6 +2099,15 @@
           "word": "惰性",
           "word_reading": "だせい",
           "word_meaning": "타성"
+        },
+        {
+          "char": "憐",
+          "radical": "忄",
+          "component": "粦",
+          "meaning": "불쌍히 여기다",
+          "word": "可憐",
+          "word_reading": "かれん",
+          "word_meaning": "가련함"
         }
       ]
     },
@@ -5525,6 +5534,15 @@
           "word": "惰性",
           "word_reading": "だせい",
           "word_meaning": "타성"
+        },
+        {
+          "char": "憐",
+          "radical": "忄",
+          "component": "粦",
+          "meaning": "불쌍히 여기다",
+          "word": "可憐",
+          "word_reading": "かれん",
+          "word_meaning": "가련함"
         }
       ]
     },
