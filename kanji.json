@@ -1,5 +1,5 @@
 {
-  "total_words": 3620,
+  "total_words": 3640,
   "levels": {
     "1": {
       "radicals": [
@@ -3433,6 +3433,15 @@
           "word": "繰り広げる",
           "word_reading": "くりひろげる",
           "word_meaning": "펼치다, 전개하다"
+        },
+        {
+          "char": "紙",
+          "radical": "糸",
+          "component": "氏",
+          "meaning": "종이",
+          "word": "紙幣",
+          "word_reading": "しへい",
+          "word_meaning": "지폐"
         }
       ]
     },
