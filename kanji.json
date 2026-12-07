@@ -1,5 +1,5 @@
 {
-  "total_words": 3680,
+  "total_words": 3700,
   "levels": {
     "1": {
       "radicals": [
@@ -3460,6 +3460,15 @@
           "word": "紙幣",
           "word_reading": "しへい",
           "word_meaning": "지폐"
+        },
+        {
+          "char": "汲",
+          "radical": "氵",
+          "component": "及",
+          "meaning": "긷다",
+          "word": "汲む",
+          "word_reading": "くむ",
+          "word_meaning": "긷다, (마음을) 헤아리다"
         }
       ]
     },
@@ -6886,6 +6895,15 @@
           "word": "譲歩",
           "word_reading": "じょうほ",
           "word_meaning": "양보"
+        },
+        {
+          "char": "汲",
+          "radical": "氵",
+          "component": "及",
+          "meaning": "긷다",
+          "word": "汲む",
+          "word_reading": "くむ",
+          "word_meaning": "긷다, (마음을) 헤아리다"
         }
       ]
     }
