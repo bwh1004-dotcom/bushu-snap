@@ -1,5 +1,5 @@
 {
-  "total_words": 3640,
+  "total_words": 3680,
   "levels": {
     "1": {
       "radicals": [
@@ -1359,6 +1359,15 @@
           "word": "お伽話",
           "word_reading": "おとぎばなし",
           "word_meaning": "옛날이야기, 동화"
+        },
+        {
+          "char": "搭",
+          "radical": "扌",
+          "component": "荅",
+          "meaning": "싣다, 타다",
+          "word": "搭載",
+          "word_reading": "とうさい",
+          "word_meaning": "탑재"
         }
       ]
     },
@@ -2108,6 +2117,15 @@
           "word": "可憐",
           "word_reading": "かれん",
           "word_meaning": "가련함"
+        },
+        {
+          "char": "譲",
+          "radical": "言",
+          "component": "襄",
+          "meaning": "양보하다",
+          "word": "譲歩",
+          "word_reading": "じょうほ",
+          "word_meaning": "양보"
         }
       ]
     },
@@ -4515,6 +4533,15 @@
           "word": "お伽話",
           "word_reading": "おとぎばなし",
           "word_meaning": "옛날이야기, 동화"
+        },
+        {
+          "char": "譲",
+          "radical": "言",
+          "component": "襄",
+          "meaning": "양보하다",
+          "word": "譲歩",
+          "word_reading": "じょうほ",
+          "word_meaning": "양보"
         }
       ]
     },
@@ -5552,6 +5579,15 @@
           "word": "可憐",
           "word_reading": "かれん",
           "word_meaning": "가련함"
+        },
+        {
+          "char": "搭",
+          "radical": "扌",
+          "component": "荅",
+          "meaning": "싣다, 타다",
+          "word": "搭載",
+          "word_reading": "とうさい",
+          "word_meaning": "탑재"
         }
       ]
     },
@@ -6841,6 +6877,15 @@
           "word": "淀む",
           "word_reading": "よどむ",
           "word_meaning": "탁해지다, 고이다"
+        },
+        {
+          "char": "譲",
+          "radical": "言",
+          "component": "襄",
+          "meaning": "양보하다",
+          "word": "譲歩",
+          "word_reading": "じょうほ",
+          "word_meaning": "양보"
         }
       ]
     }
