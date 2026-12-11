@@ -1,5 +1,5 @@
 {
-  "total_words": 3740,
+  "total_words": 3760,
   "levels": {
     "1": {
       "radicals": [
@@ -1368,6 +1368,24 @@
           "word": "搭載",
           "word_reading": "とうさい",
           "word_meaning": "탑재"
+        },
+        {
+          "char": "揶",
+          "radical": "扌",
+          "component": "耶",
+          "meaning": "놀리다",
+          "word": "揶揄",
+          "word_reading": "やゆ",
+          "word_meaning": "야유, 조롱"
+        },
+        {
+          "char": "揄",
+          "radical": "扌",
+          "component": "兪",
+          "meaning": "비꼬다",
+          "word": "揶揄",
+          "word_reading": "やゆ",
+          "word_meaning": "야유, 조롱"
         }
       ]
     },
@@ -5597,6 +5615,24 @@
           "word": "搭載",
           "word_reading": "とうさい",
           "word_meaning": "탑재"
+        },
+        {
+          "char": "揶",
+          "radical": "扌",
+          "component": "耶",
+          "meaning": "놀리다",
+          "word": "揶揄",
+          "word_reading": "やゆ",
+          "word_meaning": "야유, 조롱"
+        },
+        {
+          "char": "揄",
+          "radical": "扌",
+          "component": "兪",
+          "meaning": "비꼬다",
+          "word": "揶揄",
+          "word_reading": "やゆ",
+          "word_meaning": "야유, 조롱"
         }
       ]
     },
