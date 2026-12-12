@@ -1,5 +1,5 @@
 {
-  "total_words": 3760,
+  "total_words": 3780,
   "levels": {
     "1": {
       "radicals": [
@@ -1386,6 +1386,15 @@
           "word": "揶揄",
           "word_reading": "やゆ",
           "word_meaning": "야유, 조롱"
+        },
+        {
+          "char": "拉",
+          "radical": "扌",
+          "component": "立",
+          "meaning": "끌고 가다",
+          "word": "拉致",
+          "word_reading": "らち",
+          "word_meaning": "납치"
         }
       ]
     },
@@ -5633,6 +5642,15 @@
           "word": "揶揄",
           "word_reading": "やゆ",
           "word_meaning": "야유, 조롱"
+        },
+        {
+          "char": "拉",
+          "radical": "扌",
+          "component": "立",
+          "meaning": "끌고 가다",
+          "word": "拉致",
+          "word_reading": "らち",
+          "word_meaning": "납치"
         }
       ]
     },
