@@ -1,5 +1,5 @@
 {
-  "total_words": 3780,
+  "total_words": 3800,
   "levels": {
     "1": {
       "radicals": [
@@ -2153,6 +2153,15 @@
           "word": "譲歩",
           "word_reading": "じょうほ",
           "word_meaning": "양보"
+        },
+        {
+          "char": "諺",
+          "radical": "言",
+          "component": "彦",
+          "meaning": "속담",
+          "word": "諺",
+          "word_reading": "ことわざ",
+          "word_meaning": "속담"
         }
       ]
     },
@@ -3496,6 +3505,15 @@
           "word": "汲む",
           "word_reading": "くむ",
           "word_meaning": "긷다, (마음을) 헤아리다"
+        },
+        {
+          "char": "沿",
+          "radical": "氵",
+          "component": "㕣",
+          "meaning": "따르다, 끼고 가다",
+          "word": "沿う",
+          "word_reading": "そう",
+          "word_meaning": "(~을) 따르다"
         }
       ]
     },
@@ -4578,6 +4596,15 @@
           "word": "譲歩",
           "word_reading": "じょうほ",
           "word_meaning": "양보"
+        },
+        {
+          "char": "諺",
+          "radical": "言",
+          "component": "彦",
+          "meaning": "속담",
+          "word": "諺",
+          "word_reading": "ことわざ",
+          "word_meaning": "속담"
         }
       ]
     },
@@ -6958,6 +6985,24 @@
           "word": "汲む",
           "word_reading": "くむ",
           "word_meaning": "긷다, (마음을) 헤아리다"
+        },
+        {
+          "char": "諺",
+          "radical": "言",
+          "component": "彦",
+          "meaning": "속담",
+          "word": "諺",
+          "word_reading": "ことわざ",
+          "word_meaning": "속담"
+        },
+        {
+          "char": "沿",
+          "radical": "氵",
+          "component": "㕣",
+          "meaning": "따르다, 끼고 가다",
+          "word": "沿う",
+          "word_reading": "そう",
+          "word_meaning": "(~을) 따르다"
         }
       ]
     }
