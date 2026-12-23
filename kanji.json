@@ -1,5 +1,5 @@
 {
-  "total_words": 3840,
+  "total_words": 3880,
   "levels": {
     "1": {
       "radicals": [
@@ -1395,6 +1395,42 @@
           "word": "拉致",
           "word_reading": "らち",
           "word_meaning": "납치"
+        },
+        {
+          "char": "掲",
+          "radical": "扌",
+          "component": "曷",
+          "meaning": "내걸다",
+          "word": "掲げる",
+          "word_reading": "かかげる",
+          "word_meaning": "내걸다, 높이 들다"
+        },
+        {
+          "char": "措",
+          "radical": "扌",
+          "component": "昔",
+          "meaning": "조처하다",
+          "word": "措置",
+          "word_reading": "そち",
+          "word_meaning": "조치"
+        },
+        {
+          "char": "播",
+          "radical": "扌",
+          "component": "番",
+          "meaning": "뿌리다, 퍼뜨리다",
+          "word": "伝播",
+          "word_reading": "でんぱ",
+          "word_meaning": "전파, 퍼져나감"
+        },
+        {
+          "char": "擁",
+          "radical": "扌",
+          "component": "雍",
+          "meaning": "끌어안다",
+          "word": "擁護",
+          "word_reading": "ようご",
+          "word_meaning": "옹호"
         }
       ]
     },
@@ -2162,6 +2198,15 @@
           "word": "諺",
           "word_reading": "ことわざ",
           "word_meaning": "속담"
+        },
+        {
+          "char": "護",
+          "radical": "言",
+          "component": "蒦",
+          "meaning": "지키다",
+          "word": "護衛",
+          "word_reading": "ごえい",
+          "word_meaning": "호위"
         }
       ]
     },
@@ -3514,6 +3559,24 @@
           "word": "沿う",
           "word_reading": "そう",
           "word_meaning": "(~을) 따르다"
+        },
+        {
+          "char": "糾",
+          "radical": "糸",
+          "component": "丩",
+          "meaning": "꼬이다, 바로잡다",
+          "word": "紛糾",
+          "word_reading": "ふんきゅう",
+          "word_meaning": "분규"
+        },
+        {
+          "char": "濾",
+          "radical": "氵",
+          "component": "慮",
+          "meaning": "거르다",
+          "word": "濾過",
+          "word_reading": "ろか",
+          "word_meaning": "여과"
         }
       ]
     },
@@ -4605,6 +4668,15 @@
           "word": "諺",
           "word_reading": "ことわざ",
           "word_meaning": "속담"
+        },
+        {
+          "char": "護",
+          "radical": "言",
+          "component": "蒦",
+          "meaning": "지키다",
+          "word": "護衛",
+          "word_reading": "ごえい",
+          "word_meaning": "호위"
         }
       ]
     },
@@ -5678,6 +5750,42 @@
           "word": "拉致",
           "word_reading": "らち",
           "word_meaning": "납치"
+        },
+        {
+          "char": "掲",
+          "radical": "扌",
+          "component": "曷",
+          "meaning": "내걸다",
+          "word": "掲げる",
+          "word_reading": "かかげる",
+          "word_meaning": "내걸다, 높이 들다"
+        },
+        {
+          "char": "措",
+          "radical": "扌",
+          "component": "昔",
+          "meaning": "조처하다",
+          "word": "措置",
+          "word_reading": "そち",
+          "word_meaning": "조치"
+        },
+        {
+          "char": "播",
+          "radical": "扌",
+          "component": "番",
+          "meaning": "뿌리다, 퍼뜨리다",
+          "word": "伝播",
+          "word_reading": "でんぱ",
+          "word_meaning": "전파, 퍼져나감"
+        },
+        {
+          "char": "擁",
+          "radical": "扌",
+          "component": "雍",
+          "meaning": "끌어안다",
+          "word": "擁護",
+          "word_reading": "ようご",
+          "word_meaning": "옹호"
         }
       ]
     },
@@ -7003,6 +7111,24 @@
           "word": "沿う",
           "word_reading": "そう",
           "word_meaning": "(~을) 따르다"
+        },
+        {
+          "char": "護",
+          "radical": "言",
+          "component": "蒦",
+          "meaning": "지키다",
+          "word": "護衛",
+          "word_reading": "ごえい",
+          "word_meaning": "호위"
+        },
+        {
+          "char": "濾",
+          "radical": "氵",
+          "component": "慮",
+          "meaning": "거르다",
+          "word": "濾過",
+          "word_reading": "ろか",
+          "word_meaning": "여과"
         }
       ]
     }
