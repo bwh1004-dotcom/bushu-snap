@@ -1,5 +1,5 @@
 {
-  "total_words": 3880,
+  "total_words": 3900,
   "levels": {
     "1": {
       "radicals": [
@@ -2207,6 +2207,15 @@
           "word": "護衛",
           "word_reading": "ごえい",
           "word_meaning": "호위"
+        },
+        {
+          "char": "詞",
+          "radical": "言",
+          "component": "司",
+          "meaning": "말, 글귀",
+          "word": "台詞",
+          "word_reading": "せりふ",
+          "word_meaning": "대사"
         }
       ]
     },
@@ -4677,6 +4686,15 @@
           "word": "護衛",
           "word_reading": "ごえい",
           "word_meaning": "호위"
+        },
+        {
+          "char": "詞",
+          "radical": "言",
+          "component": "司",
+          "meaning": "말, 글귀",
+          "word": "台詞",
+          "word_reading": "せりふ",
+          "word_meaning": "대사"
         }
       ]
     },
@@ -7129,6 +7147,15 @@
           "word": "濾過",
           "word_reading": "ろか",
           "word_meaning": "여과"
+        },
+        {
+          "char": "詞",
+          "radical": "言",
+          "component": "司",
+          "meaning": "말, 글귀",
+          "word": "台詞",
+          "word_reading": "せりふ",
+          "word_meaning": "대사"
         }
       ]
     }
